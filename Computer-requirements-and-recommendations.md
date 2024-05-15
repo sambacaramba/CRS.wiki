@@ -7,4 +7,5 @@ Recommended: <br />
 CPU +6cores <br />
 RAM: 128GB <br />
 
-![image](https://github.com/sambacaramba/CRS/assets/3353339/f4e71d29-a6ca-43b4-a726-c6f9dd32c78a)
+![image](https://github.com/sambacaramba/CRS/assets/3353339/f71cab80-926b-437f-81f4-b8f25bf4d232)
+
