@@ -1,6 +1,6 @@
 Required: <br />
 Matlab R2022B <br />
-CPU:  -  <br />
+CPU:  any multi core cpu  <br />
 RAM: 3x uncompressed data amount (in many cases 64GB will suffice)  <br />
 <br />
 Recommended: <br />
