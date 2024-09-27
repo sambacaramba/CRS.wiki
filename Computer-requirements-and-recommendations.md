@@ -1,5 +1,5 @@
 Required: <br />
-Matlab R2022B <br />
+Matlab R2022B (progress bar doesn't work with newer versions)  <br />
 CPU:  any multi core cpu  <br />
 RAM: 3x uncompressed data amount (in many cases 64GB will suffice)  <br />
 <br />
