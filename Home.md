@@ -3,7 +3,7 @@ Welcome to the CRS wiki!
 Download the instructions from the link below. 
 
 
-[CRS_Analysis-Pipeline_A_Step-by-Step_Guide.docx](https://github.com/sambacaramba/CRS/files/15481077/CRS_Analysis-Pipeline_A_Step-by-Step_Guide.docx)
+[CRS_Analysis-Pipeline_A_Step-by-Step_Guide.docx](https://github.com/user-attachments/files/17162283/CRS_Analysis-Pipeline_A_Step-by-Step_Guide.27thSep2024.docx)
 
 
 Scripts used from other sources: 
